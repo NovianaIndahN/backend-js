@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1796271155829,
+    "noPendaftaran": "SPMB-2026-3158",
+    "namaLengkap": "Diah Tri Novitasari",
+    "email": "diah@gmail.com",
+    "jurusan": "RPL",
+    "fotoUrl": "http://localhost:3000/uploads/1796271155755-692618905.jpg",
+    "password_setelah_di_hash": "$2b$10$1HWSR6zoZu4oi4s5C7vso.d0YRpT9KpAcOb74RxHVYElZLutFJp5a",
+    "status": "Terdaftar"
+  },
+  {
+    "id": 1796279267561,
+    "noPendaftaran": "SPMB-2026-3088",
+    "namaLengkap": "nila",
+    "email": "coba123@gmail.com",
+    "jurusan": "RPL",
+    "fotoUrl": null,
+    "password_setelah_di_hash": "$2b$10$y.1kT9B/Pq5sBmzbmJR.UeLn159ZWP.xH5VWw7b.GD3GLNiQ64x46",
+    "status": "Terdaftar"
+  }
+]

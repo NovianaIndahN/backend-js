@@ -1,0 +1,155 @@
+[
+  {
+    "id": 1796268082618,
+    "noPendaftaran": "SPMB-2026-1643",
+    "namaLengkap": "Anastasya Ayu",
+    "email": "anstsya.yu.s@gmail.com",
+    "jurusan": "RPL",
+    "password_setelah_di_hash": "$2b$10$YxkKLKe./hVlWP.g8WnrTeJi3bXDEARMCxgxjhGic9NlbH5tKMRfe",
+    "status": "Terdaftar"
+  },
+  {
+    "id": 1796268206925,
+    "noPendaftaran": "SPMB-2026-3569",
+    "namaLengkap": "Naila",
+    "email": "anstsya.yu.s@gmail.com",
+    "jurusan": "RPL",
+    "password_setelah_di_hash": "$2b$10$EJft5WZtmF6eU8pOdcVMmeZaUVuk11tZK1.x/LD7TtCeB4ZVBQWS.",
+    "status": "Terdaftar"
+  },
+  {
+    "id": 1796269161273,
+    "noPendaftaran": "SPMB-2026-7343",
+    "namaLengkap": "Anastasya Ayu",
+    "email": "anstsya.yu.s@gmail.com",
+    "jurusan": "RPL",
+    "password_setelah_di_hash": "$2b$10$bbZG7alYWLUIQHBdAckMGeGgK3wxRRq9onBMQEa5PuQJD7G3fpsHW",
+    "status": "Terdaftar"
+  },
+  {
+    "id": 1796269185639,
+    "noPendaftaran": "SPMB-2026-5442",
+    "namaLengkap": "diah",
+    "email": "diah123@gmail.com",
+    "jurusan": "RPL",
+    "password_setelah_di_hash": "$2b$10$.SkVAbuulitCdk0YSaK69eBD.JhUTYoXQuS9ssnRIfGsCCLPdCV86",
+    "status": "Terdaftar"
+  },
+  {
+    "id": 1796269225036,
+    "noPendaftaran": "SPMB-2026-4022",
+    "namaLengkap": "diah",
+    "email": "diah@gmail.com",
+    "jurusan": "RPL",
+    "password_setelah_di_hash": "$2b$10$8amXio5cTPGZXGdyIo1yuO27qUV96CHx5QHnMQD5IShvZZWC9X7My",
+    "status": "Terdaftar"
+  },
+  {
+    "id": 1796269516310,
+    "noPendaftaran": "SPMB-2026-9640",
+    "namaLengkap": "Anastasya Ayu Sukmawati",
+    "email": "anstsya.yu.s@gmail.com",
+    "jurusan": "RPL",
+    "password_setelah_di_hash": "$2b$10$2C08YvscpSm/hdHRcUEeuOOCMk9DA.19d/34DeFUAeSIHB/q6gbLu",
+    "status": "Terdaftar"
+  },
+  {
+    "id": 1796270244429,
+    "noPendaftaran": "SPMB-2026-5574",
+    "namaLengkap": "Budi Santoso",
+    "email": "budi@gmail.com",
+    "jurusan": "RPL",
+    "password_setelah_di_hash": "$2b$10$XnIfOVrbjlCnuW/1EbnEN.vAf4o0fGr0Doc6T1aGCtDwm3urdlcWi",
+    "status": "Terdaftar"
+  },
+  {
+    "id": 1796270685162,
+    "noPendaftaran": "SPMB-2026-8071",
+    "namaLengkap": "Anastasya Ayu",
+    "email": "anstsya.yu.s@gmail.com",
+    "jurusan": "RPL",
+    "fotoUrl": "http://localhost:3000/uploads/1796270685089-340172648.jpg",
+    "password_setelah_di_hash": "$2b$10$IXYBbI7mh8ihnPqkhTB1DuNr.tUdLCVj2zw.ZnDC3htfqPtqQdiFO",
+    "status": "Terdaftar"
+  },
+  {
+    "id": 1796270855602,
+    "noPendaftaran": "SPMB-2026-8119",
+    "namaLengkap": "Naila",
+    "email": "naila123@gmail.com",
+    "jurusan": "RPL",
+    "fotoUrl": "http://localhost:3000/uploads/1796270855532-521520389.jpg",
+    "password_setelah_di_hash": "$2b$10$OD7db3jshdXbbjxEBZ8vu.srBPs.Dsa6gmrb0Ca/ufpdIpQZ06rda",
+    "status": "Terdaftar"
+  },
+  {
+    "id": 1796271049796,
+    "noPendaftaran": "SPMB-2026-5754",
+    "namaLengkap": "Novi",
+    "email": "Novi123@gmail.com",
+    "jurusan": "RPL",
+    "fotoUrl": "http://localhost:3000/uploads/1796271049729-707760777.jpeg",
+    "password_setelah_di_hash": "$2b$10$Vxj9tie9h1b8bUDW7ZX5KO3VLdqIEBUzcCDYfpH0G/wEyQQkDAG2G",
+    "status": "Terdaftar"
+  },
+  {
+    "id": 1796271090526,
+    "noPendaftaran": "SPMB-2026-4097",
+    "namaLengkap": "diah",
+    "email": "diah@gmail.com",
+    "jurusan": "RPL",
+    "fotoUrl": "http://localhost:3000/uploads/1796271090459-483084475.jpg",
+    "password_setelah_di_hash": "$2b$10$.en5LQfrU8EKtKeXIgKfz.lTxtUoICdqvAdUxUQeefnh1JPsYvq5G",
+    "status": "Terdaftar"
+  },
+  {
+    "id": 1796271155829,
+    "noPendaftaran": "SPMB-2026-3158",
+    "namaLengkap": "Diah Tri Novitasari",
+    "email": "diah@gmail.com",
+    "jurusan": "RPL",
+    "fotoUrl": "http://localhost:3000/uploads/1796271155755-692618905.jpg",
+    "password_setelah_di_hash": "$2b$10$1HWSR6zoZu4oi4s5C7vso.d0YRpT9KpAcOb74RxHVYElZLutFJp5a",
+    "status": "Terdaftar"
+  },
+  {
+    "id": 1796278697578,
+    "noPendaftaran": "SPMB-2026-2477",
+    "namaLengkap": "Coba",
+    "email": "coba123@gmail.com",
+    "jurusan": "RPL",
+    "fotoUrl": "http://localhost:3000/uploads/1796278697502-632821169.png",
+    "password_setelah_di_hash": "$2b$10$zD5DQN8vIjz7BursZkKpd.hKvjiWlnDTe308MwVAlJhVrgyFnFZU2",
+    "status": "Terdaftar"
+  },
+  {
+    "id": 1796278741966,
+    "noPendaftaran": "SPMB-2026-8071",
+    "namaLengkap": "Coba",
+    "email": "coba123@gmail.com",
+    "jurusan": "RPL",
+    "fotoUrl": null,
+    "password_setelah_di_hash": "$2b$10$yTzrbCi38wmelvrGAreYfuYhsB0Q8XBD37eIYnwNgaa53cICXw1k.",
+    "status": "Terdaftar"
+  },
+  {
+    "id": 1796278814593,
+    "noPendaftaran": "SPMB-2026-6547",
+    "namaLengkap": "Coba",
+    "email": "coba123@gmail.com",
+    "jurusan": "RPL",
+    "fotoUrl": null,
+    "password_setelah_di_hash": "$2b$10$itpG/myd6YBsuD6Z7P7FuO7lQ9e6Adk0bRXmhkbLH54NVYptVUSRy",
+    "status": "Terdaftar"
+  },
+  {
+    "id": 1796279267561,
+    "noPendaftaran": "SPMB-2026-3088",
+    "namaLengkap": "nila",
+    "email": "coba123@gmail.com",
+    "jurusan": "RPL",
+    "fotoUrl": null,
+    "password_setelah_di_hash": "$2b$10$y.1kT9B/Pq5sBmzbmJR.UeLn159ZWP.xH5VWw7b.GD3GLNiQ64x46",
+    "status": "Terdaftar"
+  }
+]

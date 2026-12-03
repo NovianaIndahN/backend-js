@@ -1,0 +1,67 @@
+[2026-12-03T04:01:08.099Z] SERVER START: Backend SPMB berjalan di http://localhost:3000
+[2026-12-03T04:04:45.163Z] PENDAFTARAN BARU: Anastasya Ayu (SPMB-2026-8071) berhasil mendaftar.
+[2026-12-03T04:05:52.202Z] LOGIN GAGAL: Percobaan login admin dengan username 'anstsya.yu.s@gmail.com'.
+[2026-12-03T04:06:18.490Z] LOGIN GAGAL: Percobaan login admin dengan username 'admin@gmail.com'.
+[2026-12-03T04:06:20.092Z] LOGIN GAGAL: Percobaan login admin dengan username 'admin@gmail.com'.
+[2026-12-03T04:07:35.603Z] PENDAFTARAN BARU: Naila (SPMB-2026-8119) berhasil mendaftar.
+[2026-12-03T04:08:40.326Z] ADMIN LOGIN: Admin berhasil masuk ke sistem.
+[2026-12-03T04:09:00.646Z] BACKUP BERHASIL: File cadangan dibuat (backup-spmb-1796270940643.json).
+[2026-12-03T04:09:15.463Z] LOGIN GAGAL: Percobaan login admin dengan username 'admin121'.
+[2026-12-03T04:10:14.608Z] UPLOAD GAGAL: File too large
+[2026-12-03T04:10:22.903Z] UPLOAD GAGAL: File too large
+[2026-12-03T04:10:30.305Z] CAPTCHA GAGAL: Pendaftaran oleh Novi123@gmail.com gagal verifikasi CAPTCHA.
+[2026-12-03T04:10:41.155Z] CAPTCHA GAGAL: Pendaftaran oleh Novi123@gmail.com gagal verifikasi CAPTCHA.
+[2026-12-03T04:10:49.797Z] PENDAFTARAN BARU: Novi (SPMB-2026-5754) berhasil mendaftar.
+[2026-12-03T04:11:30.526Z] PENDAFTARAN BARU: diah (SPMB-2026-4097) berhasil mendaftar.
+[2026-12-03T04:12:29.027Z] CAPTCHA GAGAL: Pendaftaran oleh diah@gmail.com gagal verifikasi CAPTCHA.
+[2026-12-03T04:12:35.830Z] PENDAFTARAN BARU: Diah Tri Novitasari (SPMB-2026-3158) berhasil mendaftar.
+[2026-12-03T04:27:49.429Z] LOGIN GAGAL: Percobaan login admin dengan username 'admin'.
+[2026-12-03T04:27:57.802Z] ADMIN LOGIN: Admin berhasil masuk ke sistem.
+[2026-12-03T06:18:17.579Z] PENDAFTARAN BARU: Coba (SPMB-2026-2477) berhasil mendaftar.
+[2026-12-03T06:19:01.967Z] PENDAFTARAN BARU: Coba (SPMB-2026-8071) berhasil mendaftar.
+[2026-12-03T06:20:14.594Z] PENDAFTARAN BARU: Coba (SPMB-2026-6547) berhasil mendaftar.
+[2026-12-03T06:22:49.969Z] ADMIN LOGIN: Admin berhasil masuk ke sistem.
+[2026-12-03T06:23:47.321Z] BACKUP BERHASIL: File cadangan dibuat (backup-spmb-1796279027319.json).
+[2026-12-03T06:27:36.452Z] CAPTCHA GAGAL: Pendaftaran oleh coba123@gmail.com gagal verifikasi CAPTCHA.
+[2026-12-03T06:27:47.562Z] PENDAFTARAN BARU: nila (SPMB-2026-3088) berhasil mendaftar.
+[2026-12-03T06:28:23.268Z] BACKUP BERHASIL: File cadangan dibuat (backup-spmb-1796279303263.json).
+[2026-12-03T06:28:25.660Z] BACKUP BERHASIL: File cadangan dibuat (backup-spmb-1796279305658.json).
+[2026-12-03T06:28:28.439Z] BACKUP BERHASIL: File cadangan dibuat (backup-spmb-1796279308436.json).
+[2026-12-03T06:28:28.944Z] BACKUP BERHASIL: File cadangan dibuat (backup-spmb-1796279308943.json).
+[2026-12-03T06:28:29.085Z] BACKUP BERHASIL: File cadangan dibuat (backup-spmb-1796279309080.json).
+[2026-12-03T06:28:29.257Z] BACKUP BERHASIL: File cadangan dibuat (backup-spmb-1796279309255.json).
+[2026-12-03T06:28:29.472Z] BACKUP BERHASIL: File cadangan dibuat (backup-spmb-1796279309471.json).
+[2026-12-03T06:28:29.985Z] BACKUP BERHASIL: File cadangan dibuat (backup-spmb-1796279309984.json).
+[2026-12-03T06:38:22.240Z] ADMIN LOGIN: Admin berhasil masuk ke sistem.
+[2026-12-03T06:41:48.350Z] ADMIN LOGIN: Admin berhasil masuk ke sistem.
+[2026-12-03T06:46:26.613Z] BACKUP BERHASIL: File cadangan dibuat (backup-spmb-1796280386611.json).
+[2026-12-03T06:48:27.344Z] ADMIN LOGIN: Admin berhasil masuk ke sistem.
+[2026-12-03T06:48:54.703Z] SERVER START: Backend SPMB berjalan di http://localhost:3000
+[2026-12-03T06:49:10.610Z] RBAC DITOLAK: Percobaan akses fitur Admin tanpa sesi valid.
+[2026-12-03T06:49:16.698Z] RBAC DITOLAK: Percobaan akses fitur Admin tanpa sesi valid.
+[2026-12-03T06:49:31.945Z] ADMIN LOGIN: Admin berhasil masuk ke sistem.
+[2026-12-03T06:49:36.108Z] ADMIN HAPUS: Menghapus data pendaftar atas nama Anastasya Ayu.
+[2026-12-03T06:49:40.732Z] ADMIN HAPUS: Menghapus data pendaftar atas nama Anastasya Ayu.
+[2026-12-03T06:49:45.877Z] ADMIN UPDATE: Mengubah data/status siswa Naila menjadi Tidak Diterima.
+[2026-12-03T06:49:52.415Z] ADMIN UPDATE: Mengubah data/status siswa diah menjadi Diterima.
+[2026-12-03T06:49:58.036Z] ADMIN UPDATE: Mengubah data/status siswa Naila menjadi Diterima.
+[2026-12-03T06:50:03.605Z] ADMIN HAPUS: Menghapus data pendaftar atas nama Naila.
+[2026-12-03T06:50:06.362Z] ADMIN HAPUS: Menghapus data pendaftar atas nama diah.
+[2026-12-03T06:50:09.531Z] ADMIN HAPUS: Menghapus data pendaftar atas nama diah.
+[2026-12-03T06:50:12.516Z] ADMIN HAPUS: Menghapus data pendaftar atas nama Anastasya Ayu Sukmawati.
+[2026-12-03T06:50:15.520Z] ADMIN HAPUS: Menghapus data pendaftar atas nama Anastasya Ayu.
+[2026-12-03T06:50:19.255Z] ADMIN HAPUS: Menghapus data pendaftar atas nama Naila.
+[2026-12-03T06:50:25.685Z] ADMIN HAPUS: Menghapus data pendaftar atas nama Coba.
+[2026-12-03T06:50:29.473Z] ADMIN HAPUS: Menghapus data pendaftar atas nama Coba.
+[2026-12-03T06:50:32.077Z] ADMIN HAPUS: Menghapus data pendaftar atas nama Coba.
+[2026-12-03T06:51:27.388Z] ADMIN LOGIN: Admin berhasil masuk ke sistem.
+[2026-12-03T06:53:17.662Z] ADMIN LOGIN: Admin berhasil masuk ke sistem.
+[2026-12-03T06:53:21.713Z] ADMIN HAPUS: Menghapus data pendaftar atas nama Budi Santoso.
+[2026-12-03T06:53:42.092Z] ADMIN LOGIN: Admin berhasil masuk ke sistem.
+[2026-12-03T06:56:30.435Z] ADMIN HAPUS: Menghapus data pendaftar atas nama diah.
+[2026-12-03T06:56:33.525Z] ADMIN HAPUS: Menghapus data pendaftar atas nama Novi.
+[2026-12-03T06:57:07.680Z] PENDAFTARAN BARU: Coba (SPMB-2026-5313) berhasil mendaftar.
+[2026-12-03T06:57:20.951Z] ADMIN LOGIN: Admin berhasil masuk ke sistem.
+[2026-12-03T06:57:36.849Z] ADMIN UPDATE: Mengubah data/status siswa Coba menjadi Diterima.
+[2026-12-03T06:57:40.745Z] ADMIN HAPUS: Menghapus data pendaftar atas nama Coba.
+[2026-12-03T07:25:17.769Z] SERVER START: Backend SPMB berjalan di http://localhost:3000
